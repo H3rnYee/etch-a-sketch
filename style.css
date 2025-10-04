@@ -1,0 +1,23 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+#grid-container {
+    display: grid;
+    grid-template-columns: repeat(16, 1fr); /* 16 columns, equal width */
+    grid-template-rows: repeat(16, 1fr);    /* 16 rows, equal height */
+    width: 600px; /* Adjust as needed */
+    height: 600px; /* Adjust as needed, should be equal to width for square cells */
+    border: 1px solid #333;
+}
+
+.grid-cell {
+    border: 1px solid #ccc;
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+    background-color: white;
+}
