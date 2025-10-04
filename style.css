@@ -8,11 +8,10 @@ body {
 }
 
 #grid-container {
-    display: grid;
-    grid-template-columns: repeat(16, 1fr); /* 16 columns, equal width */
-    grid-template-rows: repeat(16, 1fr);    /* 16 rows, equal height */
-    width: 600px; /* Adjust as needed */
-    height: 600px; /* Adjust as needed, should be equal to width for square cells */
+    display: flex;
+    flex-wrap: wrap;
+    width: 256px; /* Adjust as needed */
+    height: 256px; /* Adjust as needed, should be equal to width for square cells */
     border: 1px solid #333;
 }
 
@@ -20,4 +19,12 @@ body {
     border: 1px solid #ccc;
     box-sizing: border-box; /* Include padding and border in the element's total width and height */
     background-color: white;
+    width: 16px;
+    height: 16px;
+    flex: 1 1 16px; /* flex-grow, flex-shrink, flex-basis */
+      /* This means:
+         - flex-grow: 1 (items can grow to fill available space)
+         - flex-shrink: 1 (items can shrink if space is limited)
+         - flex-basis: 200px (initial size of the item before growing/shrinking)
+      */
 }
