@@ -12,3 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     createGrid(gridSize);
 });
+
+gridCell.addEventListener("mouseenter", (e) => {
+    // Change background color
+    e.target.style.backgroundColor = "#ff0000";})
