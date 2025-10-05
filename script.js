@@ -1,3 +1,5 @@
+
+
 document.addEventListener('DOMContentLoaded', () => {
     const gridContainer = document.getElementById('grid-container');
     const gridSize = 16;
@@ -11,8 +13,10 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     createGrid(gridSize);
-});
 
-gridCell.addEventListener("mouseenter", (e) => {
-    // Change background color
-    e.target.style.backgroundColor = "#ff0000";})
+    gridContainer.addEventListener("mouseover", (e) => {
+        // Change background color
+        if (e.target.classList.contains("grid-cell")){
+            e.target.style.backgroundColor = "#ff0000";}
+        })
+});
