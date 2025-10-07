@@ -11,23 +11,20 @@ body {
 #grid-container {
     display: flex;
     flex-wrap: wrap;
-    width: 256px; /* Adjust as needed */
-    height: 256px; /* Adjust as needed, should be equal to width for square cells */
+    --grid-size: 10; /* CSS variable for grid size */
+    --cell-size: calc(800px / var(--grid-size)); /* Calculate cell size dynamically */
+    width: 800px;
+    height: 800px;
     border: 1px solid #333;
 }
 
 .grid-cell {
     border: 1px solid #ccc;
-    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+    box-sizing: border-box;
     background-color: white;
-    width: 16px;
-    height: 16px;
-    flex: 1 1 16px; /* flex-grow, flex-shrink, flex-basis */
-      /* This means:
-         - flex-grow: 1 (items can grow to fill available space)
-         - flex-shrink: 1 (items can shrink if space is limited)
-         - flex-basis: 200px (initial size of the item before growing/shrinking)
-      */
+    width: var(--cell-size);
+    height: var(--cell-size);
+    flex-shrink: 0; /* Prevent cells from shrinking */
 }
 
 #button {
