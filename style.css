@@ -5,6 +5,7 @@ body {
     min-height: 100vh;
     margin: 0;
     background-color: #f0f0f0;
+    flex-direction: column;
 }
 
 #grid-container {
@@ -27,4 +28,9 @@ body {
          - flex-shrink: 1 (items can shrink if space is limited)
          - flex-basis: 200px (initial size of the item before growing/shrinking)
       */
+}
+
+#button {
+    padding: 10px;
+    margin: 10px;
 }

@@ -1,8 +1,7 @@
-
-
+myButton = document.getElementById("button")
+let gridSize = 16;
 document.addEventListener('DOMContentLoaded', () => {
     const gridContainer = document.getElementById('grid-container');
-    const gridSize = 16;
 
     function createGrid(size) {
         for (let i = 0; i < size*size; i++) {
@@ -19,4 +18,11 @@ document.addEventListener('DOMContentLoaded', () => {
         if (e.target.classList.contains("grid-cell")){
             e.target.style.backgroundColor = "#ff0000";}
         })
+});
+
+myButton.addEventListener('click', function(){
+    gridSize = prompt("How many squares do you want your length be? Maximum 100");
+    if (gridSize > 100){
+        gridSize = 100
+    };
 });
